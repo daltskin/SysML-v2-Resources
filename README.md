@@ -39,6 +39,7 @@ A curated list of useful resources for learning and working with [SysML v2](http
 
 - [OMG SysML v2 Tools List](https://www.omg.org/sysml/sysmlv2/sysml-tool/) — Official OMG directory of SysML v2 tool vendors
 - [MBSE4u Tools list](https://mbse4u.com/mbse-tools/) — MBSE4u tool vendors
+- [itemis PRISM](https://prism.itemis.com/) — Lightweight SysML v2 modelling and visualisation tool for Git-native MBSE, with graphical and textual editing, validation, AI assistance, and Systems Modeling API and Codebeamer integration
 - [Eclipse SysON](https://mbse-syson.org/) — Open-source, web-based graphical SysML v2 modelling tool (Obeo / Eclipse Foundation), with Capella interoperability
 - [SysGit](https://www.sysgit.io/) — Git-based collaborative platform for SysML v2 modelling, requirements management, and systems engineering automation
 - [CATIA Magic / Cameo (Dassault Systèmes)](https://www.3ds.com/products/catia/no-magic) — Enterprise MBSE tool with SysML v2 support
